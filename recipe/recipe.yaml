@@ -1,5 +1,5 @@
 context:
-  version: "0.8.0"
+  version: "0.9.0"
 
 package:
   name: celq
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/IvanIsCoding/celq/archive/v${{ version }}.tar.gz
-  sha256: 54027c844f9847d3d3233db3573014a2d515f5f08638bfda455285678988e640
+  sha256: 5d072f08d7e98fac3ffacfae7afc8f076a785bafe42684157156d476bc670e7a
 
 build:
   number: 0
